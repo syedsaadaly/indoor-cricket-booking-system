@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php --version)",
+      "Bash(composer --version)",
+      "Read(//home/saad/projects/**)",
+      "Bash(composer create-project *)",
+      "Bash(cp -r indoor-temp/. indoor/)",
+      "Bash(rm -rf indoor-temp)",
+      "Bash(cat)",
+      "Bash(touch /home/saad/projects/indoor/database/database.sqlite)",
+      "Bash(php artisan *)",
+      "Bash(php -m)",
+      "Bash(mysql --version)",
+      "Bash(mysqladmin -u root ping)",
+      "Bash(mysql -u saad -e \"CREATE DATABASE IF NOT EXISTS indoor_cricket CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\")",
+      "Bash(echo \"exit: $?\")",
+      "Read(//home/saad/**)",
+      "Bash(sudo mysql *)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(mysql -u root -proot -e \"SHOW DATABASES;\")",
+      "Bash(mysql -u root -p123456 -e \"SHOW DATABASES;\")",
+      "Bash(apt list *)",
+      "Bash(dpkg -l)",
+      "Bash(apt-cache show *)",
+      "Bash(php -i)",
+      "Bash(mysql -u root -e \"SHOW DATABASES;\")",
+      "Bash(mysql -u root --socket=/var/run/mysqld/mysqld.sock -e \"SHOW DATABASES;\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(mysql -u root -psecret -e \"CREATE DATABASE IF NOT EXISTS indoor_cricket CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; SHOW DATABASES;\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/)",
+      "Bash(curl -s http://127.0.0.1:8000/booking -v)",
+      "Bash(curl -s \"http://127.0.0.1:8000/booking\")",
+      "Bash(python3 -c \"import sys; data=sys.stdin.read\\(\\); print\\(data[:2000]\\)\")",
+      "Bash(kill 271192)",
+      "Bash(nohup php *)",
+      "Bash(curl -s \"http://127.0.0.1:8000/booking/availability?date=2026-05-10\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/booking/calendar-data?month=2026-05\")"
+    ],
+    "additionalDirectories": [
+      "/tmp"
+    ]
+  }
+}
