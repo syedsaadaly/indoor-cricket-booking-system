@@ -4,6 +4,16 @@
 @section('content')
 
 <form method="POST" action="{{ route('admin.settings.update') }}">
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <ul style="margin:0;">
+                @foreach ($errors->all() as $error)
+                    <li>{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+    
     @csrf
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start">
 
